@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="t d">
+<title id="t">Togid</title><desc id="d">From noisy signals to clear decisions. Manufacturing quality, automation, and practical AI.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#101d29"/><stop offset="1" stop-color="#071017"/></linearGradient><linearGradient id="trace"><stop stop-color="#52a7a5" stop-opacity=".3"/><stop offset=".67" stop-color="#73f6d2"/><stop offset="1" stop-color="#ffcb8c"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#294450" stroke-width="1"/></pattern><clipPath id="frame"><rect width="1000" height="290" rx="26"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<path fill="url(#bg)" d="M0 0h1000v290H0z"/>
+<path fill="url(#grid)" opacity=".54" d="M630 0h370v290H630z"/>
+<rect x="1" y="1" width="998" height="288" rx="25" fill="none" stroke="#30505a" stroke-width="2"/>
+<path d="M660 145H956" stroke="#58717d" stroke-width="1" stroke-dasharray="5 7"/>
+<path d="M661 145h13l8-12 8 30 10-53 11 69 11-83 12 69 10-30 10 12h16l14-25 12 39 11-16h24l12-15 13 15h88" stroke="url(#trace)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="946" cy="145" r="6" fill="#ffcb8c"/><circle cx="946" cy="145" r="13" stroke="#ffcb8c" opacity=".4" fill="none"/>
+<g font-family="monospace" font-weight="600" letter-spacing="2.7" fill="#87e7d3">
+<text x="46" y="56" font-size="17">TOGID / PORTFOLIO</text>
+<text x="46" y="232" font-size="17">QUALITY ENGINEERING · AUTOMATION · AI</text>
+<text x="664" y="215" font-size="13" fill="#a2b8c4">INPUT</text><text x="879" y="215" font-size="13" fill="#ffcb8c">DECISION</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#f3f8fc">
+<text x="44" y="128">From noisy signals</text><text x="44" y="188">to clear decisions.</text>
+</g></g></svg>
