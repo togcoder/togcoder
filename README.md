@@ -6,6 +6,8 @@
 
 I work close to a production line, and I build the tools I wish it had: software that turns raw measurements into an answer someone can act on. When a job is too long to do by hand, I teach AI agents to do it and make them prove the result.
 
+**[See the portfolio, with live demos](https://togcoder.github.io)**
+
 ## On the factory floor
 
 <a href="https://github.com/togcoder/qit-scanner-v2"><img src="https://raw.githubusercontent.com/togcoder/qit-scanner-v2/main/docs/images/hero.png" alt="QIT Scanner V2" width="100%"></a>
